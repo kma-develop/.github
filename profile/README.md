@@ -10,7 +10,7 @@
 | 프로젝트 | 하는 일 | 핵심 방법 |
 |---|---|---|
 | [kma-anomaly](https://github.com/kma-develop/kma-anomaly) | ASOS 시간자료로 이상 기상과 관측 장비 이상 징후를 찾아 웹 화면으로 보여 줍니다 | 로버스트 z점수(중앙값·MAD), 풍속계 건강도 지표 |
-| [kma-windrose](https://github.com/kma-develop/kma-windrose) | 월별 바람장미를 직전 10년과 비교해 특이점을 찾고, 원인이 날씨인지 관측 계통인지 진단합니다 | Jensen-Shannon 거리, 방위 회전 추정, 인접 지점 비교, 계단 탐지 |
+| [kma-windrose](https://github.com/kma-develop/kma-windrose) | 월별 바람장미를 직전 10년과 비교해 특이점을 찾고, 원인이 날씨인지 관측 계통인지 진단합니다 | 출현빈도 차이(%p, 총변동거리), 방위 회전 추정, 인접 지점 비교, 주 단위 계단 탐지 |
 
 ## 검증 결과
 
